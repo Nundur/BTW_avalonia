@@ -1,0 +1,58 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:BTW_avalonia.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="BTW_avalonia.Views.MainView"
+             x:DataType="vm:MainViewModel">
+    <Design.DataContext>
+        <!-- This only sets the DataContext for the previewer in an IDE,
+        to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+        <vm:MainViewModel />
+    </Design.DataContext>
+    <Canvas Name="azEnCanvasom" Background="Black" Focusable="True" Width="700" Height="700" Margin="0 0 0 0">
+
+        <Image Canvas.Left="50" Canvas.Top="50" Name="padlo" Source="avares://BTW_avalonia/Assets/images/environment/padlok/fu fakkal nagy.png" Width="600" Height="600"/>
+
+        <TextBlock Name="kiiratas" Foreground="White"></TextBlock>
+
+        <Rectangle Name="FA2" Canvas.Left="416" Canvas.Top="252" Width="60" Height="120" RenderTransformOrigin="2.034,1.448" HorizontalAlignment="Left" VerticalAlignment="Top">
+            <Rectangle.Fill>
+                <ImageBrush Source="avares://BTW_avalonia/Assets/images/trees/fa2.png"/>
+            </Rectangle.Fill>
+        </Rectangle>
+        <Rectangle Name="akadaly" Canvas.Left="416" Canvas.Top="50" Width="234" Height="60" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+        <Image Name="HazFal" Source="avares://BTW_avalonia/Assets/images/environment/buildings/hazfal.png" Canvas.Left="104" Canvas.Top="161" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+        <Ellipse x:Name="bobby_shadow" Width="30" Height="10" Opacity="0.5" Canvas.Left="545" Canvas.Top="469" Fill="Black" HorizontalAlignment="Left" VerticalAlignment="Center">
+            <!--azért 155 mert 140+15. És azért 15 mer 30 a shadow, a kis emberke 60px széles, közepibe a számsornak beilesztjuk a harmincat és oldalt 15-15 marad.-->
+        </Ellipse>
+        <Rectangle x:Name="BOBBY" Width="60" Height="60" Canvas.Left="530" Canvas.Top="414" HorizontalAlignment="Left" VerticalAlignment="Top">
+            <Rectangle.Fill>
+                <ImageBrush Source="avares://BTW_avalonia/Assets/images/bobby elore.png"/>
+            </Rectangle.Fill>
+        </Rectangle>
+
+        <Image Source="avares://BTW_avalonia/Assets/images/environment/buildings/teto.png" Canvas.Left="53" Canvas.Top="-106" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <Rectangle x:Name="tetofedoxd" Fill="Black" Width="504" Height="60" HorizontalAlignment="Center" VerticalAlignment="Top" Canvas.Top="-10"/>
+
+        <Image Source="avares://BTW_avalonia/Assets/images/environment/buildings/kerites.png" Canvas.Left="113" Canvas.Top="311" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <Rectangle x:Name="akadaly2" Canvas.Left="297" Canvas.Top="364" Width="110" Height="60" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <Rectangle x:Name="akadaly3" Canvas.Left="113" Canvas.Top="364" Width="110" Height="60" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+        <Rectangle x:Name="akadaly4" Canvas.Left="53" Canvas.Top="114" Width="364" Height="218" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        <Rectangle x:Name="akadaly5" Canvas.Left="83" Canvas.Top="534" Width="60" Height="60" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+
+        <Image Name="FA" Source="avares://BTW_avalonia/Assets/images/trees/faxd.png" Canvas.Left="53" Canvas.Top="414" Width="120" Height="180" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Image Name="FA3" Source="avares://BTW_avalonia/Assets/images/trees/fa3.png" Canvas.Left="545" Canvas.Top="470" Width="120" Height="180" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+
+        <!-- <Image Name="asdBOBBY" Canvas.Left="240" Canvas.Top="232" Source="avares://BTW_avalonia/Assets/images/bobby_elore.png" Width="60" Height="60"/> -->
+
+        <!--<Image Name="FA" Source="avares://BTW_avalonia/Assets/images/trees/faxd.png" Canvas.Left="43" Canvas.Top="354" Width="120" Height="180" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Image Source="avares://BTW_avalonia/Assets/images/trees/fa2.png" Name="FA2" Canvas.Left="491" Canvas.Top="414" Width="60" Height="120" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Image Source="avares://BTW_avalonia/Assets/images/items/poti1.png" Name="poti1" Canvas.Left="503" Canvas.Top="209" Width="30" Height="30" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Image Source="avares://BTW_avalonia/Assets/images/items/poti2.png" Name="poti2" Canvas.Left="503" Canvas.Top="262" Width="30" Height="30" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Image Source="avares://BTW_avalonia/Assets/images/cuccok/lada.png" Name="lada" Canvas.Left="491" Canvas.Top="320" Width="60" Height="60"/>-->
+    </Canvas>
+</UserControl>

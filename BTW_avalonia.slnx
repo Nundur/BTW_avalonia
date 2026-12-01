@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BTW_avalonia.Browser/BTW_avalonia.Browser.csproj" />
+  <Project Path="BTW_avalonia.Desktop/BTW_avalonia.Desktop.csproj" />
+  <Project Path="BTW_avalonia/BTW_avalonia.csproj" />
+</Solution>
